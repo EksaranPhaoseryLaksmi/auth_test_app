@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "C:\\Users\\BUNSENG\\.gradle\\daemon\\7.5\\com.example.authapp-merged_res-25:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\BUNSENG\\.gradle\\daemon\\7.5\\com.example.authapp-main-27:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\BUNSENG\\.gradle\\daemon\\7.5\\com.example.authapp-merged_res-25:\\drawable_ic_eye_open.xml.flat",
+        "source": "C:\\Users\\BUNSENG\\.gradle\\daemon\\7.5\\com.example.authapp-main-27:\\drawable\\ic_eye_open.xml"
+    },
+    {
+        "merged": "C:\\Users\\BUNSENG\\.gradle\\daemon\\7.5\\com.example.authapp-merged_res-25:\\layout_activity_sign_in.xml.flat",
+        "source": "C:\\Users\\BUNSENG\\.gradle\\daemon\\7.5\\com.example.authapp-main-27:\\layout\\activity_sign_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\BUNSENG\\.gradle\\daemon\\7.5\\com.example.authapp-merged_res-25:\\drawable_ic_eye_closed.xml.flat",
+        "source": "C:\\Users\\BUNSENG\\.gradle\\daemon\\7.5\\com.example.authapp-main-27:\\drawable\\ic_eye_closed.xml"
+    },
+    {
+        "merged": "com.example.authapp-merged_res-25:/layout_activity_sign_up.xml.flat",
+        "source": "com.example.authapp-main-27:/layout/activity_sign_up.xml"
+    },
+    {
+        "merged": "com.example.authapp-merged_res-25:/layout_activity_sign_in.xml.flat",
+        "source": "com.example.authapp-main-27:/layout/activity_sign_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\BUNSENG\\.gradle\\daemon\\7.5\\com.example.authapp-merged_res-25:\\layout_activity_sign_up.xml.flat",
+        "source": "C:\\Users\\BUNSENG\\.gradle\\daemon\\7.5\\com.example.authapp-main-27:\\layout\\activity_sign_up.xml"
+    }
+]

@@ -1,0 +1,72 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.authapp"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+8-->D:\Document\auth_app_java11\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="33" />
+9-->D:\Document\auth_app_java11\app\src\main\AndroidManifest.xml
+10
+11    <application
+11-->D:\Document\auth_app_java11\app\src\main\AndroidManifest.xml:3:5-17:19
+12        android:allowBackup="true"
+12-->D:\Document\auth_app_java11\app\src\main\AndroidManifest.xml:4:9-35
+13        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+13-->[androidx.core:core:1.7.0] C:\Users\BUNSENG\.gradle\caches\transforms-3\8e460899c5d835a8cbe01376c8619d8e\transformed\core-1.7.0\AndroidManifest.xml:24:18-86
+14        android:debuggable="true"
+15        android:label="Auth Test App"
+15-->D:\Document\auth_app_java11\app\src\main\AndroidManifest.xml:5:9-38
+16        android:testOnly="true"
+17        android:theme="@style/Theme.AuthApp" >
+17-->D:\Document\auth_app_java11\app\src\main\AndroidManifest.xml:6:9-45
+18        <activity android:name="com.example.authapp.SignInActivity" />
+18-->D:\Document\auth_app_java11\app\src\main\AndroidManifest.xml:7:9-52
+18-->D:\Document\auth_app_java11\app\src\main\AndroidManifest.xml:7:19-49
+19        <activity android:name="com.example.authapp.SignUpActivity" />
+19-->D:\Document\auth_app_java11\app\src\main\AndroidManifest.xml:8:9-52
+19-->D:\Document\auth_app_java11\app\src\main\AndroidManifest.xml:8:19-49
+20        <activity
+20-->D:\Document\auth_app_java11\app\src\main\AndroidManifest.xml:9:9-16:20
+21            android:name="com.example.authapp.MainActivity"
+21-->D:\Document\auth_app_java11\app\src\main\AndroidManifest.xml:10:13-41
+22            android:exported="true" >
+22-->D:\Document\auth_app_java11\app\src\main\AndroidManifest.xml:11:13-36
+23            <intent-filter>
+23-->D:\Document\auth_app_java11\app\src\main\AndroidManifest.xml:12:13-15:29
+24                <action android:name="android.intent.action.MAIN" />
+24-->D:\Document\auth_app_java11\app\src\main\AndroidManifest.xml:13:17-69
+24-->D:\Document\auth_app_java11\app\src\main\AndroidManifest.xml:13:25-66
+25
+26                <category android:name="android.intent.category.LAUNCHER" />
+26-->D:\Document\auth_app_java11\app\src\main\AndroidManifest.xml:14:17-77
+26-->D:\Document\auth_app_java11\app\src\main\AndroidManifest.xml:14:27-74
+27            </intent-filter>
+28        </activity>
+29
+30        <provider
+30-->[androidx.emoji2:emoji2:1.0.0] C:\Users\BUNSENG\.gradle\caches\transforms-3\545a6293704a15146e5552d8fe3c5543\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:26:9-34:20
+31            android:name="androidx.startup.InitializationProvider"
+31-->[androidx.emoji2:emoji2:1.0.0] C:\Users\BUNSENG\.gradle\caches\transforms-3\545a6293704a15146e5552d8fe3c5543\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:27:13-67
+32            android:authorities="com.example.authapp.androidx-startup"
+32-->[androidx.emoji2:emoji2:1.0.0] C:\Users\BUNSENG\.gradle\caches\transforms-3\545a6293704a15146e5552d8fe3c5543\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:28:13-68
+33            android:exported="false" >
+33-->[androidx.emoji2:emoji2:1.0.0] C:\Users\BUNSENG\.gradle\caches\transforms-3\545a6293704a15146e5552d8fe3c5543\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:29:13-37
+34            <meta-data
+34-->[androidx.emoji2:emoji2:1.0.0] C:\Users\BUNSENG\.gradle\caches\transforms-3\545a6293704a15146e5552d8fe3c5543\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:31:13-33:52
+35                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+35-->[androidx.emoji2:emoji2:1.0.0] C:\Users\BUNSENG\.gradle\caches\transforms-3\545a6293704a15146e5552d8fe3c5543\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:32:17-75
+36                android:value="androidx.startup" />
+36-->[androidx.emoji2:emoji2:1.0.0] C:\Users\BUNSENG\.gradle\caches\transforms-3\545a6293704a15146e5552d8fe3c5543\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:33:17-49
+37            <meta-data
+37-->[androidx.lifecycle:lifecycle-process:2.4.0] C:\Users\BUNSENG\.gradle\caches\transforms-3\f1a0fcabf45f044b8a6cfa6f87d3734e\transformed\jetified-lifecycle-process-2.4.0\AndroidManifest.xml:31:13-33:52
+38                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+38-->[androidx.lifecycle:lifecycle-process:2.4.0] C:\Users\BUNSENG\.gradle\caches\transforms-3\f1a0fcabf45f044b8a6cfa6f87d3734e\transformed\jetified-lifecycle-process-2.4.0\AndroidManifest.xml:32:17-78
+39                android:value="androidx.startup" />
+39-->[androidx.lifecycle:lifecycle-process:2.4.0] C:\Users\BUNSENG\.gradle\caches\transforms-3\f1a0fcabf45f044b8a6cfa6f87d3734e\transformed\jetified-lifecycle-process-2.4.0\AndroidManifest.xml:33:17-49
+40        </provider>
+41    </application>
+42
+43</manifest>

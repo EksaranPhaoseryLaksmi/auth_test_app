@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\BUNSENG\\.gradle\\daemon\\7.5\\com.example.authapp-mergeDebugResources-24:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\BUNSENG\\.gradle\\daemon\\7.5\\com.example.authapp-main-27:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\BUNSENG\\.gradle\\daemon\\7.5\\com.example.authapp-mergeDebugResources-24:\\layout\\activity_sign_in.xml",
+        "source": "C:\\Users\\BUNSENG\\.gradle\\daemon\\7.5\\com.example.authapp-main-27:\\layout\\activity_sign_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\BUNSENG\\.gradle\\daemon\\7.5\\com.example.authapp-mergeDebugResources-24:\\layout\\activity_sign_up.xml",
+        "source": "C:\\Users\\BUNSENG\\.gradle\\daemon\\7.5\\com.example.authapp-main-27:\\layout\\activity_sign_up.xml"
+    },
+    {
+        "merged": "com.example.authapp-mergeDebugResources-24:/layout/activity_sign_in.xml",
+        "source": "com.example.authapp-main-27:/layout/activity_sign_in.xml"
+    },
+    {
+        "merged": "com.example.authapp-mergeDebugResources-24:/layout/activity_sign_up.xml",
+        "source": "com.example.authapp-main-27:/layout/activity_sign_up.xml"
+    }
+]
